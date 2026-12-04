@@ -1,0 +1,10 @@
+@font-face{font-family:"Plus Jakarta Sans";src:local("Plus Jakarta Sans");font-weight:200 800;font-display:swap}
+:root{
+ --wine:#7A1839;--dark:#421421;--light:#941F49;--gold:#D9A92B;--pale:#F5D77A;--paper:#FAF7F5;--line:#EADDE1;--ink:#421421;--muted:#6E5D65;--rose:#F9EDF1;--cream:#FBF3DC;--white:#fff;--green:#206249;--blue:#285682;
+ --card-shadow:0 4px 20px -2px rgba(122,24,57,.05),0 2px 6px -1px rgba(0,0,0,.02);
+ --layer-shadow:0 2px 4px rgba(122,24,57,.03),0 8px 16px rgba(122,24,57,.06),0 20px 40px rgba(122,24,57,.08);
+ --r:24px;--width:1280px;font-family:"Plus Jakarta Sans",system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--paper);font-size:15px;
+}
+*,*::before,*::after{box-sizing:border-box}body{margin:0;min-height:100vh;-webkit-font-smoothing:antialiased}button,input,select,textarea{font:inherit}button{cursor:pointer}input,button,textarea,select,summary{-webkit-tap-highlight-color:transparent}
+button{color:inherit}a{color:var(--wine)}h1,h2,h3,h4,p,ul,ol,figure,dl,dd,fieldset{margin:0}fieldset{border:0;padding:0;min-width:0}ul,ol{padding-left:1.2em}h1,h2,h3,h4{line-height:1.16;letter-spacing:-.035em;text-wrap:balance}h1{font-size:clamp(1.8rem,3.3vw,3rem);font-weight:800}h2{font-size:clamp(1.25rem,2vw,1.65rem);font-weight:800}h3{font-size:1.05rem;font-weight:750}p,li,dd{line-height:1.55}p{color:var(--muted)}small,.small{font-size:.81rem;line-height:1.5}.muted{color:var(--muted)}strong{font-weight:750}img{display:block;max-width:100%}svg{display:block;flex-shrink:0}button svg,.icon{width:1.15em;height:1.15em;vertical-align:middle}button:disabled{cursor:default;opacity:.57}::selection{background:var(--wine);color:white}:focus-visible{outline:3px solid #936b08;outline-offset:3px}[hidden]{display:none!important}.sr,.skip:not(:focus){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.skip:focus{position:fixed;z-index:200;background:white;padding:1rem;left:1rem;top:1rem}.break{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001ms!important;transition-duration:.001ms!important;scroll-behavior:auto!important}}
